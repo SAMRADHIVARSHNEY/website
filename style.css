@@ -1,0 +1,305 @@
+/* Reset */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #ffffff;
+    color: #222;
+}
+
+.highlight {
+    color: #C1274A;
+    font-weight: bold;
+}
+.word-with-line {
+    position: relative;
+    display: inline-block;
+    padding-bottom: 8px;     /* space for the underline image */
+}
+
+.word-with-line .underline-img {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100px;              /* adjust for your image size */
+    height: auto;
+    pointer-events: none;
+}
+
+
+/* Banner */
+.banner {
+    background: linear-gradient(90deg, #5A002E, #B1023A);
+    text-align: center;
+    padding: 60px 20px;
+    color: white;
+}
+
+.banner h1 {
+    font-size: 40px;
+    margin: 0;
+}
+
+.breadcrumb {
+    margin-top: 10px;
+    font-size: 20px;
+   
+}
+
+.breadcrumb span {
+    font-weight: bold;
+    color:white;
+}
+
+/* Section 1 */
+.why-section {
+    display: flex;
+    justify-content: space-between;
+    padding: 60px 8%;
+    align-items: center;
+       background-color: #fee9ee;
+}
+
+.left {
+    width: 55%;
+}
+
+.left h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.desc {
+    line-height: 1.7;
+    margin-bottom: 35px;
+    font-size: 17px;
+}
+
+
+
+.feature img {
+    width: 45px;
+    margin-right: 15px;
+}
+
+.right {
+    width: 40%;
+    text-align: center;
+}
+
+.rocket-img {
+    width: 80%;
+}
+
+/* Section 2 */
+.results-section {
+    position: relative;
+    padding: 60px 8% 120px 8%;
+    text-align: center;
+}
+
+
+
+.highlight {
+    position: relative;
+    display: inline-block;
+    padding-bottom: 8px;     /* space for the underline image */
+}
+
+.highlight .underline-img {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 200px;              /* adjust for your image size */
+    height: auto;
+    pointer-events: none;
+}
+
+
+
+
+/* Feature Box */
+.feature {
+    display: flex;
+    align-items: center;
+    background: #8B1637;   /* Match the maroon shade in screenshot */
+    padding: 20px 25px;
+    border-radius: 18px;
+    color: white;
+    margin-bottom: 18px;
+}
+
+/* White Circle Icon */
+.icon-wrapper {
+    width: 75px;
+    height: 70px;
+    background: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 5px;
+}
+
+.icon-wrapper img {
+    width: 50%;
+    height: 70%;
+    object-fit: contain;
+}
+
+/* Text in feature */
+.feature p {
+    margin: 0;
+    line-height: 1.5;
+    font-size: 18px;
+}
+
+.corner-small-pic {
+    position: absolute;
+    top: 260px;       /* adjust this value to move image up/down */
+    right: 150px;      /* adjust this value to move image left/right */
+    width: 150px;      /* size of the small image */
+    height: auto;
+    z-index: 10;      /* keeps it above background and behind rocket */
+}
+
+
+.left-corner-pic {
+    position: absolute;
+    left: 40px;      /* moves image left/right */
+    top: 1000px;      /* adjust height based on layout */
+    width: 140px;    /* adjust size */
+    height: auto;
+    z-index: 5;
+}
+
+.right-corner-pic {
+    position: absolute;
+    right: 40px;      /* moves image left/right */
+    top: 970px;      /* adjust height based on layout */
+    width: 80px;    /* adjust size */
+    height: auto;
+    z-index: 5;
+}
+
+.center-pic {
+    position: absolute;
+    right: 410px;      /* moves image left/right */
+    top: 870px;      /* adjust height based on layout */
+    width: 90px;    /* adjust size */
+    height: auto;
+    z-index: 5;
+}
+
+
+
+
+
+.results-section h2 {
+    font-size: 32px;
+}
+
+.desc2 {
+    max-width: 700px;
+    margin: 15px auto 40px auto;
+    font-size: 17px;
+    line-height: 1.7;
+    color: #801831;
+   
+
+}
+
+/* 3 boxes */
+/* New Result Card Style */
+.result-card {
+    position: relative;
+    width: 32%;
+    background: #F5E8E8;
+    padding: 60px 25px 40px 25px;
+    border-radius: 20px;
+    text-align: center;
+    font-family: 'Poppins', sans-serif;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+/* Circle Above Box */
+.icon-circle {
+    width: 70px;
+    height: 70px;
+    background: #8B1637;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    top: -35px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.icon-circle img {
+    width: 40px;
+    height: auto;
+}
+
+/* Headings */
+.result-card h3 {
+    margin-top: 20px;
+    margin-bottom: 12px;
+    font-size: 20px;
+    font-weight: 700;
+    color: #000;
+}
+
+/* Description */
+.result-card p {
+    color: #5A0030;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+/* Flex container */
+.results-container {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 80px;
+    gap: 40px;
+}
+
+
+/* Bottom dotted strip */
+
+.radial-dot{
+    position: absolute;
+    right: 40px;      /* moves image left/right */
+    top: 600px;      /* adjust height based on layout */
+    width: 200px;    /* adjust size */
+    height: auto;
+    z-index: 5;
+}
+/*.bottom-strip {
+    position: absolute;
+    right: 0;
+    bottom: -5px;
+    width: 240px;
+    opacity: 0.9;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .why-section {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .left, .right {
+        width: 100%;
+    }
+
+    .results-container {
+        flex-direction: column;
+    }
+
+    .result-box {
+        width: 100%;
+    }
+}
